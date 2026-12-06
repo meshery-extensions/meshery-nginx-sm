@@ -11,7 +11,7 @@ import (
 	"github.com/layer5io/meshery-adapter-library/adapter"
 )
 
-// Release is used to save the release informations
+// Release is used to save the release information
 
 type Release struct {
 	ID      int             `json:"id,omitempty"`
